@@ -5,7 +5,7 @@ An independent portfolio prototype for **hydroponic reservoir telemetry simulati
 ## Project Structure
 
 ```text
-hexfarm-telemetry-sim/
+sample-telemetry-sim/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
