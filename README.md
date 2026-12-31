@@ -2,6 +2,10 @@
 
 An independent portfolio prototype for **hydroponic reservoir telemetry simulation, feature engineering, anomaly detection, and interactive inspection**—built around public closed-loop hydroponics concepts (pH/EC balancing, dosing response, reservoir top-offs, and sensor reliability).
 
+## Dashboard Preview
+
+![Telemetry and fault alerts](assets/dashboard_telemetry.png) ![Evaluation Tab](assets/dashboard_evaluation.png)
+
 ## Project Structure
 
 ```text
